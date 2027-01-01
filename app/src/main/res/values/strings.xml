@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FuFolder</string>
+    <string name="xposed_description">自定义 ColorOS 系统桌面的文件夹、应用卡片和底部 Dock 栏背景（需 LSPosed）。</string>
+</resources>

@@ -1,0 +1,25 @@
+# Build output
+/build/
+*.apk
+*.aab
+*.idsig
+
+# IDE / local configuration
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Signing material
+*.keystore
+*.jks
+
+# Generated Android files
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
